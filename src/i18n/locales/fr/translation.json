@@ -1,0 +1,147 @@
+{"welcomeMessage": {
+    "login": "Se connecter",
+    "register": "Rejoins la communauté",
+    "message": "Suivez vos passions et restez informé.e de toutes les nouveautés qui compteront pour vous."
+  },
+  "loginPage": {
+    "welcomeMessage": "Restez à jour sans effort !",
+    "languageSelector": "Langue",
+    "loginButton": "Connexion",
+    "googleSignInButton": "Se connecter avec Google",
+    "successTitle": "Succès",
+    "successMessage": "Vous êtes connecté !",
+    "noAccount": "Pas encore inscrit ? ",
+    "registerLink": "Inscrivez-vous",
+    "errors": {
+      "errorTitle": "Echec de connexion",
+      "unknownErrorMessage": "Connexion impossible. Veuillez recommencer",
+      "invalidCredentialsErrorMessage": "Identifiants invalides",
+      "userdoesntexist": "L'utilisateur n'existe pas",
+      "emptyFields": "Veuillez remplir tous les champs"
+    },
+    "fieldPlaceholders": {
+      "email": "Email",
+      "password": "Mot de passe"
+    }
+  },
+  "registerPage": {
+    "registerButton": "Rejoignez-nous",
+    "pageTitle": "Rejoignez la communauté",
+    "welcomeMessage": "Rejoignez Trackify en quelques clics !",
+    "alreadyHaveAccount": "Vous avez déjà un compte ?",
+    "loginLink": "Se connecter",
+    "haveAccount": "Vous avez déjà un compte ?",
+    "successMessage": "Compte créé !",
+    "errors": {
+      "errorTitle": "Échec",
+      "unknownErrorMessage": "Une erreur est survenue. Veuillez réessayer.",
+      "emailOrUsernameExists": "L'adresse e-mail ou le nom d'utilisateur existe déjà",
+      "emptyFields": "Veuillez remplir tous les champs",
+
+      "email": {
+        "required": "L'adresse e-mail est requise",
+        "pattern": "Format d'adresse e-mail invalide",
+        "minLength": "L'adresse e-mail doit contenir au moins {{count}} caractères",
+        "maxLength": "L'adresse e-mail doit contenir au maximum {{count}} caractères",
+        "min": "La valeur de l'adresse e-mail doit être ≥ {{count}}",
+        "max": "La valeur de l'adresse e-mail doit être ≤ {{count}}",
+        "unknown": "Erreur sur le champ adresse e-mail"
+      },
+
+      "username": {
+        "required": "Le nom d'utilisateur est requis",
+        "pattern": "Format de nom d'utilisateur invalide",
+        "minLength": "Le nom d'utilisateur doit contenir au moins {{count}} caractères",
+        "maxLength": "Le nom d'utilisateur doit contenir au maximum {{count}} caractères",
+        "min": "La valeur du nom d'utilisateur doit être ≥ {{count}}",
+        "max": "La valeur du nom d'utilisateur doit être ≤ {{count}}",
+        "unknown": "Erreur sur le champ nom d'utilisateur"
+      },
+
+      "password": {
+        "required": "Le mot de passe est requis",
+        "pattern": "Format de mot de passe invalide",
+        "minLength": "Le mot de passe doit contenir au moins {{count}} caractères",
+        "maxLength": "Le mot de passe doit contenir au maximum {{count}} caractères",
+        "min": "La valeur du mot de passe doit être ≥ {{count}}",
+        "max": "La valeur du mot de passe doit être ≤ {{count}}",
+        "unknown": "Erreur sur le champ mot de passe"
+      },
+
+      "confirmPassword": {
+        "required": "La confirmation du mot de passe est requise",
+        "validate": "Les mots de passe ne correspondent pas",
+        "unknown": "Erreur sur le champ de confirmation du mot de passe"
+      },
+
+      "passwords": {
+        "mustMatch": "Les mots de passe ne correspondent pas"
+      }
+    },
+
+    "fieldPlaceholders": {
+      "email": "E-mail",
+      "password": "Mot de passe",
+      "username": "Nom d'utilisateur",
+      "confirmPassword": "Confirmer le mot de passe"
+    }
+  },
+  "settingsPage": {
+    "logoutError": "Erreur lors de la deconnexion",
+    "deleteTitle": "Supprimer le compte",
+    "deleteConfirmMessage": "Cette action est permanente. Voulez-vous vraiment supprimer votre compte ?",
+    "language": "Langue",
+    "changePassword": "Modifier le mot de passe",
+    "logout": "Deconnexion",
+    "deleteAccount": "Supprimer mon compte",
+    "greetings": "Salut, {{username}}!",
+    "subtitle": "Personnalise ton expérience Trackify"
+  },
+  "changePassword": {
+    "title": "Modifier le mot de passe",
+    "subtitle": "Mettez à jour votre mot de passe",
+    "current": "Mot de passe actuel",
+    "new": "Nouveau mot de passe",
+    "confirm": "Confirmer le nouveau mot de passe",
+    "hint": "{{ min }} – ∞ caractères",
+    "save": "Sauvegarder le mot de passe",
+    "successTitle": "Succès",
+    "successDesc": "Votre mot de passe a bien été changé",
+    "errors": {
+      "currentRequired": "Le mot de passe actuel est requis",
+      "currentInvalid": "Le mot de passe actuel est incorrect",
+      "policy": "Le mot de passe ne respecte pas les exigences de sécurité",
+      "mustDiffer": "Le nouveau mot de passe doit différer du mot de passe actuel",
+      "unknown": "Une erreur est survenue.",
+      "emptyFields": "Veuillez remplir tous les champs"
+    }
+  },
+  "languageSelector": {
+    "en": "Anglais",
+    "fr": "Français"
+  },
+  "errors": {
+      "requiredField": "{{field}} est un champ requis",
+      "string": {
+        "min": "{{field}} doit avoir au moins {{min}} caractères",
+        "max": "{{field}} doit avoir au plus {{max}} caractères"
+      },
+      "email": { "invalid": "{{field}} doit avoir une adresse email valide" },
+      "url": { "invalid": "{{field}} doit avoir une URL valide" },
+      "number": {
+        "min": "{{field}} doit être ≥ {{min}}",
+        "max": "{{field}} doit être ≤ {{max}}",
+        "integer": "{{field}} doit avoir une valeur entiere"
+      }
+    },
+    "fields": {
+      "email": "Email",
+      "password": "Mot de passe"
+    },
+    "common": {
+      "cancel": "Annuler",
+      "confirm": "Confirmer",
+      "delete": "Supprimer",
+      "save": "Sauvegarder"
+    }
+}

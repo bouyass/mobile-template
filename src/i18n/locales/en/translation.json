@@ -1,0 +1,146 @@
+{
+  "welcomePage": {
+    "login": "Login to your account",
+    "register": "Join the community",
+    "message": "Follow your passions and stay tuned with all the news that matter to you."
+  },
+  "loginPage": {
+    "welcomeMessage": "Stay tuned effortlessly!",
+    "languageSelector": "Language",
+    "loginButton": "Login",
+    "googleSignInButton": "Sign in with Google",
+    "successTitle": "Success",
+    "successMessage": "You're logged in !",
+    "noAccount": "Don't have an account ?",
+    "registerLink": "Register",
+    "errors": {
+      "errorTitle": "Failure",
+      "unknownErrorMessage": "Login failed. Please try again",
+      "invalidCredentialsErrorMessage": "Invalid credentials",
+      "userdoesntexist": "User doesn't exist",
+      "emptyFields": "Please fill in all fields"
+    },
+    "fieldPlaceholders": {
+      "email": "Email",
+      "password": "Password"
+    }
+  },
+  "registerPage": {
+    "registerButton": "Join us",
+    "pageTitle": "Join the community",
+    "welcomeMessage": "Join Trackify in a few clicks !",
+    "alreadyHaveAccount": "Already have an account ?",
+    "loginLink": "Login",
+    "haveAccount": "Already have an account ?",
+    "successMessage": "Account created !",
+    "errors": {
+      "errorTitle": "Failure",
+      "unknownErrorMessage": "Something went wrong. Please try again",
+      "emailOrUsernameExists": "Email or username already exists",
+      "emptyFields": "Please fill in all fields",
+
+      "email": {
+        "required": "Email is required",
+        "pattern": "Invalid email format",
+        "minLength": "Email must be at least {{count}} characters long",
+        "maxLength": "Email must be at most {{count}} characters long",
+        "min": "Email value must be ≥ {{count}}",
+        "max": "Email value must be ≤ {{count}}",
+        "unknown": "Error with the email field"
+      },
+
+      "username": {
+        "required": "Username is required",
+        "pattern": "Invalid username format",
+        "minLength": "Username must be at least {{count}} characters long",
+        "maxLength": "Username must be at most {{count}} characters long",
+        "min": "Username value must be ≥ {{count}}",
+        "max": "Username value must be ≤ {{count}}",
+        "unknown": "Error with the username field"
+      },
+
+      "password": {
+        "required": "Password is required",
+        "pattern": "Invalid password format",
+        "minLength": "Password must be at least {{count}} characters long",
+        "maxLength": "Password must be at most {{count}} characters long",
+        "min": "Password value must be ≥ {{count}}",
+        "max": "Password value must be ≤ {{count}}",
+        "unknown": "Error with the password field"
+      },
+
+      "confirmPassword": {
+        "required": "Password confirmation is required",
+        "validate": "Passwords do not match",
+        "unknown": "Error with the confirmation field"
+      },
+
+      "passwords": {
+        "mustMatch": "Passwords don't match"
+      }
+    },
+
+    "fieldPlaceholders": {
+      "email": "Email",
+      "password": "Password",
+      "username": "Username",
+      "confirmPassword": "Confirm password"
+    }
+  },
+  "settingsPage": {
+    "deleteTitle": "Delete account",
+    "deleteConfirmMessage": "This action is permanent. Are you sure you want to delete your account ?",
+    "logoutError": "Error logging out",
+    "language": "Language",
+    "changePassword": "Change password",
+    "logout": "Logout",
+    "deleteAccount": "Delete my account",
+    "greetings": "Hi, {{username}} !",
+    "subtitle": "Personalize your Trackify experience"
+  },
+  "changePassword": {
+    "title": "Change password",
+    "subtitle": "Change your password",
+    "current": "Current password",
+    "new": "New password",
+    "confirm": "Confirm new password",
+    "hint": "{{ min }}–∞ characters",
+    "save": "Save password",
+    "successTitle": "Password updated",
+    "successDesc": "Your password has been changed successfully.",
+    "errors": {
+      "currentRequired": "Current password is required",
+      "currentInvalid": "Current password is incorrect",
+      "policy": "Password does not meet security requirements",
+      "mustDiffer": "New password must be different from current one",
+      "unknown": "Unable to change password. Please try again.",
+      "emptyFields": "Please fill in all fields"
+    }
+  },
+  "languageSelector": {
+    "en": "English",
+    "fr": "French"
+  },
+  "errors": {
+    "requiredField": "{{field}} is a required field",
+    "string": {
+      "min": "{{field}} must be at least {{min}} characters",
+      "max": "{{field}} must be at most {{max}} characters"
+    },
+    "email": { "invalid": "{{field}} must be a valid email" },
+    "url": { "invalid": "{{field}} must be a valid URL" },
+    "number": {
+      "min": "{{field}} must be ≥ {{min}}",
+      "max": "{{field}} must be ≤ {{max}}",
+      "integer": "{{field}} must be an integer"
+    }
+  },
+  "fields": {
+    "email": "Email",
+    "password": "Password"
+  },
+  "common": {
+    "cancel": "Cancel",
+    "delete": "Delete"
+  }
+}

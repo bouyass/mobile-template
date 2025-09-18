@@ -1,0 +1,62 @@
+name: Mobile- Build (EAS)
+
+on:
+    workflow_dispatch:
+        inputs:
+            profile:
+                description: 'Build profile'
+                required: true
+                default: 'development'
+            platform:
+                description: 'android / ios / all'
+                required: true
+                default: all
+    pull_request:
+            
+jobs:
+    build:
+        name: Build ${{ inputs.platform }} (${{ inputs.profile }})
+        runs-on: ubuntu-latest
+        env:
+            EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+            EAS_NO_VCS_INFO: 1
+        steps:
+            - uses: actions/checkout@v4
+            
+            - uses: actions/setup-node@v4
+              with:
+                  node-version: 20
+            
+            - name: Cache node modules
+              uses: actions/cache@v4
+              with:
+                  path: |
+                    **/node_modules
+                  key: ${{ runner.os }}-node20-${{ hashFiles('**/package-lock.json', '**/yarn.lock') }}
+                  restore-keys: |
+                      ${{ runner.os }}-node20-
+            
+            - name: Install deps
+              run: |
+                npm ci
+                npm i -g eas-cli
+            
+            - name: Determine platforms
+              id: p
+              run: | 
+                if [ "${{ inputs.platform }}" = "all" ]; then
+                    echo "matrix=[\"android\",\"ios\"]" >> $GITHUB_OUTPUT
+                else
+                    echo "matrix=[\"${{ inputs.platform }}\"]" >> $GITHUB_OUTPUT
+                fi
+            
+            - name: Build (matrix)
+              uses: nick-fields/retry@v3
+              with:
+                  timeout_minutes: 60
+                  max_attempts: 2
+                  command: |
+                    for PLAT in $(jq -r '.[]' <<< '${{ steps.p.outputs.matrix }}'); do
+                        echo "▶ Building $PLAT (${{ inputs.profile }})"
+                        eas build --non-interactive --platform $PLAT --profile ${{ inputs.profile }} --wait
+                    done

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "206756094371",
+    "project_id": "numidia-labs",
+    "storage_bucket": "numidia-labs.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:206756094371:android:8f48ec87280fadf7feba16",
+        "android_client_info": {
+          "package_name": "com.trackifymobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9KjfLSpNVpeUiSz7c04xQTmEmFB7Cm_s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
